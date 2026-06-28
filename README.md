@@ -143,6 +143,11 @@
 # 克隆项目
 git clone https://github.com/ZhuLinsen/daily_stock_analysis.git && cd daily_stock_analysis
 
+# 创建并激活虚拟环境（推荐，避免依赖污染全局 Python）
+python -m venv .venv
+source .venv/bin/activate          # Linux / macOS
+# .\.venv\Scripts\Activate.ps1     # Windows PowerShell
+
 # 安装依赖
 pip install -r requirements.txt
 
@@ -152,6 +157,8 @@ cp .env.example .env && vim .env
 # 运行分析
 python main.py
 ```
+
+> 后续启动只需重新激活虚拟环境（`source .venv/bin/activate` 或 `.\.venv\Scripts\Activate.ps1`），再执行 `python main.py` 即可；退出虚拟环境运行 `deactivate`。
 
 常用命令：
 
